@@ -157,72 +157,74 @@
 
             {
                 name: "Armstrong Number Finder",
-                file: "Assignment/Armstrong Number.html"
+                file: "Armstrong%20Number.html"
             },
 
             {
                 name: "Number Patterns",
-                file: "Assignment/Ass13.html"
+                file: "Ass13.html"
             },
 
             {
                 name: "Three Lowest & Highest Numbers",
-                file: "Assignment/Assign5.html"
+                file: "Assign5.html"
             },
 
             {
                 name: "Alphabetical String Sort",
-                file: "Assignment/assignment6.html"
+                file: "assignment6.html"
             },
 
             {
                 name: "Password Strength Checker",
-                file: "Assignment/ASSIGNMENT7.HTML"
+                file: "ASSIGNMENT7.HTML"
             },
 
             {
                 name: "Style Customizer",
-                file: "Assignment/assignment8.html"
+                file: "assignment8.html"
             },
 
             {
                 name: "Student Details Form",
-                file: "Assignment/assignment9.html"
+                file: "assignment9.html"
             },
 
             {
                 name: "String Combinations",
-                file: "Assignment/assignment10.html"
+                file: "assignment10.html"
             },
 
             {
                 name: "Dynamic Navigation Bar",
-                file: "Assignment/assignment11.html"
+                file: "assignment11.html"
             },
 
             {
                 name: "Mouse Events on Images",
-                file: "Assignment/ASSIGNMENT12.HTML"
+                file: "ASSIGNMENT12.HTML"
             },
 
             {
                 name: "Password Checker Practice",
-                file: "Assignment/assignmenttt7.html"
+                file: "assignmenttt7.html"
             },
 
             {
                 name: "Chess Board Layout",
-                file: "Assignment/chess.html"
+                file: "chess.html"
             },
 
             {
                 name: "Assignment 13",
-                file: "Assignment/assignment13.html"
+                file: "assignment13.html"
             }
 
         ];
 
         const container = document.getElementById("assignmentContainer");
+
+        const basePath = "/Java-Script-Assignments-1-13-/Assignment/";
 
         assignments.forEach((item, index) => {
 
@@ -239,7 +241,7 @@
 
             const link = document.createElement("a");
             link.textContent = "Open Assignment";
-            link.href = item.file;
+            link.href = basePath + item.file;
             link.target = "_blank";
             link.rel = "noopener";
 
